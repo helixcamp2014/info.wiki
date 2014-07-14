@@ -14,3 +14,5 @@ Example classes: Marker, Duck, Car, Triangle
 [Coding puzzles with Flappy Bird](http://learn.code.org/flappy/1)
 
 [game of life lexicon](http://www.bitstorm.org/gameoflife/lexicon)
+
+[google drive with game of life examples](https://drive.google.com/folderview?id=0B9rthpa9bLumWnhUcmppbzltODg&usp=drive_web)
