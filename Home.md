@@ -1,4 +1,4 @@
-Welcome to the helix camp 2014 wiki!
+Welcome to the Helix Camp 2014 Wiki!
 
 # Brief notes on Programming and Mathematics
 * (one view is that) Mathematics is a language that is useful for describing the universe
