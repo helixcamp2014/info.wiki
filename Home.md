@@ -10,4 +10,5 @@ Example classes: Marker, Duck, Car, Triangle
 
 #Links
 [Code.org - programming puzzles](http://learn.code.org)
-[Coding puzzles with flappy bird](learn.code.org/flappy/1)
+
+[Coding puzzles with flappy bird](http://learn.code.org/flappy/1)
