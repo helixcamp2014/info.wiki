@@ -7,7 +7,7 @@ Welcome to the Helix Camp 2014 Wiki!
 * Object Oriented programming is a way to model "things" in the universe
 * A Class defines a type (of thing) representing the properties of the thing, and operations/functions/procedures that can operate on an instance of the class.
 Example classes: Marker, Duck, Car, Triangle
-1
+
 #Links
 [Code.org - Programming puzzles](http://learn.code.org)
 
