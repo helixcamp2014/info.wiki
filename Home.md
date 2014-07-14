@@ -5,5 +5,5 @@ Welcome to the helix camp 2014 wiki!
 * computer programming relates to implementing algorithms or procedures to solve problems in the real world
 * computer programming sometimes has different notations that pure mathematics (recall "=")
 * Object Oriented programming is a way to model "things" in the universe
-* A Class represents a type (of thing) representing the properties of the thing, and operations/functions/procedures that can operate on an instance of the class.
+* A Class defines a type (of thing) representing the properties of the thing, and operations/functions/procedures that can operate on an instance of the class.
 Example classes: Marker, Duck, Car, Triangle
