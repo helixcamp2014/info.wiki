@@ -9,6 +9,6 @@ Welcome to the Helix Camp 2014 Wiki!
 Example classes: Marker, Duck, Car, Triangle
 
 #Links
-[Code.org - programming puzzles](http://learn.code.org)
+[Code.org - Programming puzzles](http://learn.code.org)
 
-[Coding puzzles with flappy bird](http://learn.code.org/flappy/1)
+[Coding puzzles with Flappy Bird](http://learn.code.org/flappy/1)
