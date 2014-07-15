@@ -19,4 +19,4 @@ Example classes: Marker, Duck, Car, Triangle
 
 [Google Drive with Game of Life examples](https://drive.google.com/folderview?id=0B9rthpa9bLumWnhUcmppbzltODg&usp=drive_web)
 
-[Google Hangouts Screencast (Pixel Hero/RPG)](https://plus.google.com/hangouts/_/g5mwwbkydzixwc35mryqpkjv5ea)
+[Google Hangouts Screencast (Pixel Hero/RPG/Pixel Game)](https://plus.google.com/hangouts/_/g5mwwbkydzixwc35mryqpkjv5ea)
