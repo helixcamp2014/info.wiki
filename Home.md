@@ -11,7 +11,7 @@ Example classes: Marker, Duck, Car, Triangle
 * Classes are used to modularize code (divide and conquer)
 
 #Links
-[pixel hero files on google drive] (https://drive.google.com/folderview?id=0B9rthpa9bLumSHBRUHd5MU9uRnM&usp=sharing)
+[PixelHero Files on Google Drive] (https://drive.google.com/folderview?id=0B9rthpa9bLumSHBRUHd5MU9uRnM&usp=sharing)
 
 [Code.org - Programming puzzles](http://learn.code.org)
 
