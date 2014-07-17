@@ -22,3 +22,5 @@ Example classes: Marker, Duck, Car, Triangle
 [Google Drive with Game of Life examples](https://drive.google.com/folderview?id=0B9rthpa9bLumWnhUcmppbzltODg&usp=drive_web)
 
 [Assets for 2048 clone] (https://drive.google.com/folderview?id=0B9rthpa9bLumR09hdVl6c1dlb1k&usp=sharing)
+
+[screencast] (https://plus.google.com/hangouts/_/gut2catyjta3j2gvnklge5ta5qa)
