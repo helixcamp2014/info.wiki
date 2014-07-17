@@ -20,3 +20,5 @@ Example classes: Marker, Duck, Car, Triangle
 [Game of Life Lexicon](http://www.bitstorm.org/gameoflife/lexicon)
 
 [Google Drive with Game of Life examples](https://drive.google.com/folderview?id=0B9rthpa9bLumWnhUcmppbzltODg&usp=drive_web)
+
+[Assets for 2048 clone] (https://drive.google.com/folderview?id=0B9rthpa9bLumR09hdVl6c1dlb1k&usp=sharing)
