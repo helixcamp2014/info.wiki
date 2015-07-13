@@ -11,7 +11,10 @@ Example classes: Marker, Duck, Car, Triangle
 * Classes are used to modularize code (divide and conquer)
 
 #Links
-[PixelHero Files on Google Drive] (https://drive.google.com/folderview?id=0B9rthpa9bLumSHBRUHd5MU9uRnM&usp=sharing)
+
+[Info on Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+
+[Info on Cellular Automata] (https://en.wikipedia.org/wiki/Cellular_automaton)
 
 [Code.org - Programming puzzles](http://learn.code.org)
 
@@ -19,9 +22,6 @@ Example classes: Marker, Duck, Car, Triangle
 
 [Game of Life Lexicon](http://www.bitstorm.org/gameoflife/lexicon)
 
-[Google Drive with Game of Life examples](https://drive.google.com/folderview?id=0B9rthpa9bLumWnhUcmppbzltODg&usp=drive_web)
-
 [Assets for 2048 clone] (https://drive.google.com/folderview?id=0B9rthpa9bLumR09hdVl6c1dlb1k&usp=sharing)
 
 [Ball and Plane bouncing physics demo] (https://drive.google.com/file/d/0B9rthpa9bLumWUlTTTRNMUJ4UmM/edit?usp=sharing)
-[screencast] (https://plus.google.com/hangouts/_/gut2catyjta3j2gvnklge5ta5qa)
