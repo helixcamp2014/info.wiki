@@ -25,3 +25,11 @@ Example classes: Marker, Duck, Car, Triangle
 [Assets for 2048 clone] (https://drive.google.com/folderview?id=0B9rthpa9bLumR09hdVl6c1dlb1k&usp=sharing)
 
 [Ball and Plane bouncing physics demo] (https://drive.google.com/file/d/0B9rthpa9bLumWUlTTTRNMUJ4UmM/edit?usp=sharing)
+
+[Notes on Video Games and Mathematics] (http://nrich.maths.org/1374)
+
+[Linear Feedback Shift Registers] (https://en.wikipedia.org/wiki/Linear_feedback_shift_register)
+
+[Discussion on Simplex Noise] (http://staffwww.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf)
+
+[More on Simplex Noise] (http://www.csee.umbc.edu/~olano/s2002c36/ch02.pdf)
