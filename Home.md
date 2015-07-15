@@ -33,3 +33,5 @@ Example classes: Marker, Duck, Car, Triangle
 [Discussion on Simplex Noise] (http://staffwww.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf)
 
 [More on Simplex Noise] (http://www.csee.umbc.edu/~olano/s2002c36/ch02.pdf)
+
+[flappy bird tutorial] (http://noobtuts.com/unity/2d-flappy-bird-game)
